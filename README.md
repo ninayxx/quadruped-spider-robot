@@ -2,7 +2,7 @@
 
 A 12-servo, four-legged spider robot controlled by an Arduino Pro Mini. It can stand, sit, walk forward and backward, turn, wave, and "shake hands". It also has an ultrasonic sensor so it can walk on its own and turn away from obstacles.
 
-Built in the Auotonomous Vehicle Lab (AVL) at a Cal Poly Pomona internship (2026).
+Built independently during my internship at the Autonomous Vehicle Lab (AVL) at Cal Poly Pomona (2026).
 
 ![Final robot front view](docs/images/robot_front.jpeg)
 ![Final robot top view](docs/images/robot_top.jpeg)
@@ -11,12 +11,12 @@ Built in the Auotonomous Vehicle Lab (AVL) at a Cal Poly Pomona internship (2026
 
 ## Reference project
 
-This project is based on the **[DIY Spider Robot (Quad robot, Quadruped)](https://www.instructables.com/DIY-Spider-RobotQuad-robot-Quadruped/)** on Instructables. We used its mechanical design, leg geometry, and walking gait / inverse kinematics code as our starting point.
+This project is based on the **[DIY Spider Robot (Quad robot, Quadruped)](https://www.instructables.com/DIY-Spider-RobotQuad-robot-Quadruped/)** on Instructables. I used its mechanical design, leg geometry, and walking gait / inverse kinematics code as my starting point.
 
-Here's how our build is different:
+Here's how my build is different:
 
-- **Different electrical setup.** In the original, the Pro Mini drives the servos directly. We use a **PCA9685 16-channel PWM servo driver** that talks to the Pro Mini over **I2C**. The Pro Mini only sends target positions, and the PCA9685 makes all 12 servo signals. We rewrote the low-level servo code to match, and added our own calibration tools (see below).
-- **Added an ultrasonic sensor.** We wired an **HC-SR04** to the Pro Mini and added an **AUTO mode**: the robot walks forward and turns left whenever something is closer than 15 cm.
+- **Different electrical setup.** In the original, the Pro Mini drives the servos directly. I used a **PCA9685 16-channel PWM servo driver** that talks to the Pro Mini over **I2C**. The Pro Mini only sends target positions, and the PCA9685 makes all 12 servo signals. I rewrote the low-level servo code to match, and added my own calibration tools (see below).
+- **Added an ultrasonic sensor.** I wired an **HC-SR04** to the Pro Mini and added an **AUTO mode**: the robot walks forward and turns left whenever something is closer than 15 cm.
 
 ---
 
@@ -122,7 +122,6 @@ With the `robot` environment uploaded, open the Serial Monitor at 9600 baud and 
 | `u` | Print ultrasonic distance |
 | `a` | AUTO mode: walk forward and avoid obstacles (any key stops it) |
 
-<!-- TODO (optional): add a GIF or video of the robot walking / avoiding an obstacle -->
 ![Robot walking](docs/images/walking.gif)
 
 ---
